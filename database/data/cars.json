@@ -1,0 +1,12 @@
+[
+    {"product": "Toyota Corolla", "category": "Economy", "quantity": 5, "price": 60},
+    {"product": "Ford Mustang", "category": "Luxury", "quantity": 3, "price": 150},
+    {"product": "Honda CR-V", "category": "SUV", "quantity": 8, "price": 90},
+    {"product": "VW Polo", "category": "Economy", "quantity": 10, "price": 45},
+    {"product": "BMW X5", "category": "Luxury", "quantity": 2, "price": 200},
+    {"product": "Nissan Qashqai", "category": "SUV", "quantity": 6, "price": 80},
+    {"product": "Renault Clio", "category": "Compact", "quantity": 12, "price": 40},
+    {"product": "Audi A4", "category": "Luxury", "quantity": 4, "price": 120},
+    {"product": "Toyota RAV4", "category": "SUV", "quantity": 7, "price": 95},
+    {"product": "Ford Fiesta", "category": "Compact", "quantity": 15, "price": 35}
+]
